@@ -175,3 +175,14 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Verdant Seasons — the entry this file ships.
+// Four seasons, one garden: plant in spring, tend through summer,
+// harvest in autumn, and let the beds rest under winter snow.
+// The seasons turn on a timer; the score is the harvest you kept.
+export const VERDANT_SEASONS_ENTRY = {
+  title: "Verdant Seasons",
+  seasons: ["spring", "summer", "autumn", "winter"],
+  version: "1.0.0",
+  bounty: "best-gardening-game-20261201-2200",
+} as const;
